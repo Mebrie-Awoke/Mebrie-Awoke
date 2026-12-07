@@ -2,23 +2,34 @@
 
 **AI/ML Engineer • Backend-Focused Full-Stack Developer**
 
-I build practical software and AI-powered systems that address real-world problems. My work spans applied machine learning, computer vision, intelligent automation, and backend engineering.
+I design and build practical software and AI-powered systems that solve real-world problems. My interests include applied machine learning, computer vision, intelligent automation, and reliable backend engineering.
 
-Fourth-year Information Science student at **Addis Ababa University**, based in Addis Ababa, Ethiopia.
+I am a fourth-year Information Science student at **Addis Ababa University**, based in Addis Ababa, Ethiopia. I enjoy taking ideas from problem definition and model development through API integration, deployment, and usable web or mobile applications.
 
-## Focus
+## Core Focus
 
-- Applied Machine Learning, NLP, and Computer Vision
-- AI-powered applications and intelligent systems
-- Python backend development and REST APIs
-- Full-stack and mobile application development
-- Model integration, deployment, and production workflows
+- **AI & Machine Learning:** Applied ML, NLP, computer vision, LLM-powered applications
+- **Backend Engineering:** Python, Django REST Framework, FastAPI, API design
+- **Full-Stack Development:** React, JavaScript, responsive web applications
+- **Mobile Development:** React Native, Expo, Flutter
+- **Production Workflows:** Model integration, databases, testing, deployment
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mebrie-Awoke&theme=transparent&hide_border=true" alt="Mebrie Awoke's GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mebrie-Awoke&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" height="165" alt="Mebrie Awoke's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mebrie-Awoke&layout=compact&hide_border=true&theme=transparent&langs_count=8" height="165" alt="Most used programming languages" />
+</p>
 
 ## Featured Projects
 
 > Selected projects with live previews. Screenshots below are captured from the deployed applications.
 
-### [SmartFarm AI](https://github.com/Mebrie-Awoke/Smart-Farm-AI-integrated-System) · [Live](https://smartfarme.vercel.app/)
+### [SmartFarm AI](https://github.com/Mebrie-Awoke/Smart-Farm-AI-integrated-System) · [Live Demo](https://smartfarme.vercel.app/)
 
 An agricultural decision-support platform combining machine learning and computer vision. Includes crop and fertilizer recommendations, plant-disease image screening, cultivation guidance, climate visualization, and an AI farm assistant.
 
