@@ -26,7 +26,7 @@ I am a fourth-year Information Science student at **Addis Ababa University**, ba
 
 > Selected projects with live previews. Screenshots below are captured from the deployed applications.
 
-### [SmartFarm AI](https://github.com/Mebrie-Awoke/Smart-Farm-AI-integrated-System) · [Live(https://smartfarme.vercel.app/)
+### [SmartFarm AI](https://github.com/Mebrie-Awoke/Smart-Farm-AI-integrated-System) · [Live](https://smartfarme.vercel.app/)
 
 An agricultural decision-support platform combining machine learning and computer vision. Includes crop and fertilizer recommendations, plant-disease image screening, cultivation guidance, climate visualization, and an AI farm assistant.
 
