@@ -1,10 +1,12 @@
-# Mebrie Awoke
+# [Mebrie Awoke](https://mebrieawoke.vercel.app/)
 
 **AI/ML Engineer • Backend-Focused Full-Stack Developer**
 
 I design and build practical software and AI-powered systems that solve real-world problems. My interests include applied machine learning, computer vision, intelligent automation, and reliable backend engineering.
 
 I am a fourth-year Information Science student at **Addis Ababa University**, based in Addis Ababa, Ethiopia. I enjoy taking ideas from problem definition and model development through API integration, deployment, and usable web or mobile applications.
+
+[![Mebrie Awoke — Portfolio](screenshots/portfolio.png)](https://mebrieawoke.vercel.app/)
 
 ## Core Focus
 
@@ -60,12 +62,6 @@ A mobile computer-vision application for understanding classroom and library env
 An IT service-management and support-ticketing platform built for organizational workflows. Supports employee requests, technician assignment, ticket tracking, role-based access, and administration through web and mobile clients.
 
 **Stack:** Django REST Framework, MongoDB, React, Flutter
-
-### [Personal Portfolio](https://github.com/Mebrie-Awoke/Portfolio) · [Live Portfolio](https://mebrieawoke.vercel.app/)
-
-A responsive developer portfolio with an AI assistant grounded in profile information and a contact form.
-
-**Stack:** React, Vite, FastAPI, Groq
 
 ## Technical Skills
 
