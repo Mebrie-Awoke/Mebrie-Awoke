@@ -4,7 +4,7 @@
 
 I build practical software and AI-powered systems that address real-world problems. My work spans applied machine learning, computer vision, intelligent automation, and backend engineering.
 
-Information Systems student at **Addis Ababa University**, based in Addis Ababa, Ethiopia.
+Fourth-year Information Science student at **Addis Ababa University**, based in Addis Ababa, Ethiopia.
 
 ## Focus
 
@@ -36,7 +36,7 @@ An IT service-management and support-ticketing platform built for organizational
 
 **Stack:** Django REST Framework, MongoDB, React, Flutter
 
-### [Personal Portfolio](https://github.com/Mebrie-Awoke/Portfolio)
+### [Personal Portfolio](https://github.com/Mebrie-Awoke/Portfolio) · [Live Portfolio](https://mebrieawoke.vercel.app/)
 A responsive developer portfolio with an AI assistant grounded in profile information and a contact form.
 
 **Stack:** React, Vite, FastAPI, Groq
