@@ -17,7 +17,7 @@ I am a fourth-year Information Science student at **Addis Ababa University**, ba
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mebrie-Awoke&theme=transparent&hide_border=true" alt="Mebrie Awoke's GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Mebrie-Awoke&theme=transparent&hide_border=true&hide_total_contributions=true" alt="Current and longest GitHub contribution streak" />
 </p>
 
 ## Featured Projects
