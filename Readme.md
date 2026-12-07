@@ -11,18 +11,13 @@ I am a fourth-year Information Science student at **Addis Ababa University**, ba
 - **AI & Machine Learning:** Applied ML, NLP, computer vision, LLM-powered applications
 - **Backend Engineering:** Python, Django REST Framework, FastAPI, API design
 - **Full-Stack Development:** React, JavaScript, responsive web applications
-- **Mobile Development:** React Native, Expo, Flutter
+- **Mobile Development:** React Native, Expo
 - **Production Workflows:** Model integration, databases, testing, deployment
 
 ## GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Mebrie-Awoke&theme=transparent&hide_border=true" alt="Mebrie Awoke's GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mebrie-Awoke&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" height="165" alt="Mebrie Awoke's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mebrie-Awoke&layout=compact&hide_border=true&theme=transparent&langs_count=8" height="165" alt="Most used programming languages" />
 </p>
 
 ## Featured Projects
