@@ -30,14 +30,14 @@ I am a fourth-year Information Science student at **Addis Ababa University**, ba
 
 An agricultural decision-support platform combining machine learning and computer vision. Includes crop and fertilizer recommendations, plant-disease image screening, cultivation guidance, climate visualization, and an AI farm assistant.
 
-![SmartFarm AI homepage](screenshots/smartfarm.png)
+[![SmartFarm AI homepage](screenshots/smartfarm.png)](https://smartfarme.vercel.app/)
 
 <details>
 <summary>More SmartFarm AI screenshots</summary>
 
-![SmartFarm AI – additional view 1](screenshots/smartfarm2.png)
+[![SmartFarm AI – additional view 1](screenshots/smartfarm2.png)](https://smartfarme.vercel.app/)
 
-![SmartFarm AI – additional view 2](screenshots/smartfarm3.png)
+[![SmartFarm AI – additional view 2](screenshots/smartfarm3.png)](https://smartfarme.vercel.app/)
 
 </details>
 
@@ -47,7 +47,7 @@ An agricultural decision-support platform combining machine learning and compute
 
 An AI-powered career platform for creating professional resumes, analyzing CVs, matching jobs, and generating cover letters. Includes PDF export, user accounts, and manually verified Premium subscriptions.
 
-![Birhan AI career platform homepage](screenshots/birhan.png)
+[![Birhan AI career platform homepage](screenshots/birhan.png)](https://birhancv.vercel.app/)
 
 **Stack:** Python, Django REST Framework, React, Vite, MongoDB, Groq
 
